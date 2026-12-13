@@ -25,7 +25,7 @@ An Agentic Corrective RAG system built with LangGraph, featuring hybrid retrieva
 
 
 ### 3. [Voice Controlled Car](https://github.com/TELIBO/VoiceControlledCar)
-Arduino project This project implements a voice-controlled car using an Arduino board and a Voice Recognition Module.
+Description of the proposed Idea: The central idea is to harness voice recognition technology to facilitate a more inclusive and engaging play experience for small children and empower disabled patients lacking lower limb mobility. For children, the project aims to eliminate the dependence on electronic devices, allowing them to interact with toys through intuitive voice commands. Simultaneously, for disabled individuals, the technology can be adapted to motorized wheelchairs, offering an independent and dignified means of movement without requiring assistance
 
 ---
 
