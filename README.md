@@ -19,7 +19,6 @@ I enjoy building Software Applications. I'm interested in Agentic AI and Cloud a
 ### 1. [Project One](https://github.com/TELIBO/MockSensei)
 MockMantra is an AI-powered interview preparation platform designed to help candidates prepare for real-world interviews. It generates role-specific interview questions, allows users to practice through voice or text, and provides AI-generated ratings, feedback, and suggested answers to improve their performance.
 
-Live-htttps://mock-sensei-dbpl.vercel.app/
 
 ### 2. [Project Two](https://github.com/TELIBO/corrective-rag)
 An Agentic Corrective RAG system built with LangGraph, featuring hybrid retrieval, cross-encoder reranking, web search fallback, and answer reflection for improved response accuracy.
