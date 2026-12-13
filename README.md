@@ -107,7 +107,7 @@ A voice-controlled robotic car designed with accessibility and interactive learn
 
 I'm always interested in connecting with developers, exploring new technologies, and discussing interesting ideas.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/sanjay-sajnani-b8a301256)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sanjay-sajnani-b8a301256/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/TELIBO)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/TELIBO/)
 
