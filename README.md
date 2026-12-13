@@ -17,8 +17,9 @@ I enjoy building Software Applications. I'm interested in Agentic AI and Cloud a
 ## 🚀 Featured Projects
 
 ### 1. [Project One](https://github.com/YOUR_USERNAME/REPO_ONE)
-[What it does]  
-**Built with:** [tech]
+MockMantra is an AI-powered interview preparation platform designed to help candidates prepare for real-world interviews. It generates role-specific interview questions, allows users to practice through voice or text, and provides AI-generated ratings, feedback, and suggested answers to improve their performance.
+
+mock-sensei-dbpl.vercel.app/
 
 ### 2. [Project Two](https://github.com/YOUR_USERNAME/REPO_TWO)
 [What it does]  
